@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "updated": "2024-09-27",
+  "source": "Intel Core 13th/14th Gen desktop processor Vmin Shift instability guidance (September 2024)",
+  "microcode": {
+    "first_mitigation": 293,
+    "voltage_cap": 297,
+    "latest_known": 299,
+    "labels": {
+      "293": "0x125",
+      "297": "0x129",
+      "299": "0x12B"
+    }
+  },
+  "affected_models": [
+    "i9-13900KS", "i9-13900K", "i9-13900KF", "i9-13900F", "i9-13900",
+    "i7-13700K", "i7-13700KF", "i7-13790F", "i7-13700F", "i7-13700",
+    "i5-13600K", "i5-13600KF",
+    "i9-14900KS", "i9-14900K", "i9-14900KF", "i9-14900F", "i9-14900",
+    "i7-14700K", "i7-14700KF", "i7-14790F", "i7-14700F", "i7-14700",
+    "i5-14600K", "i5-14600KF"
+  ],
+  "notes": [
+    "Intel lists these desktop models as potentially affected by the Vmin Shift instability issue. Being on the list does not mean a CPU is defective.",
+    "Intel has confirmed a very small number of reports on the i5-13600K/KF and i5-14600K/KF. Non-K i5 and i3 models are not part of the published list.",
+    "0x125 was the first mitigation, 0x129 limits voltage requests above 1.55 V, and 0x12B rolls up earlier fixes. Microcode is delivered through a motherboard BIOS update."
+  ]
+}
